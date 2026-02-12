@@ -1,0 +1,1 @@
+{"dateModified":1525378005,"fileData":"/* @Author ITsMagic */\n\n/// Run only once\nvoid start() {}\n\n/// Repeat every frame\nvoid repeat() {}\n\n@Override\npublic String getComponentMenu() {\n  return \"AFPP\";\n} \n","fileSizeBytes":164}
